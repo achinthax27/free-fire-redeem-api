@@ -1,0 +1,12 @@
+{
+  "name": "free-fire-redeem-api",
+  "version": "1.0.0",
+  "description": "Free Fire Singapore Redeem Codes API",
+  "main": "api/codes.js",
+  "scripts": {
+    "start": "node api/codes.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
